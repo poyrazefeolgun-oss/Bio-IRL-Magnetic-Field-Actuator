@@ -1,0 +1,4 @@
+customtkinter==5.2.2
+pyserial==3.5
+pydualsense==0.7.5
+pyinstaller==6.20.0

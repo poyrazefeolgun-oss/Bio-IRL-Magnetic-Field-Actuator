@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+*.exe
+*.whl
+*.zip
+*.log
+*.csv
+!assets/default_dynamic_calibration_profile.csv
+calibration_tools/calibration_runs/
+calibration_tools/test_runs/
+calibration_tools/gui_matlab_*/
+arduino-cli.yaml
+
